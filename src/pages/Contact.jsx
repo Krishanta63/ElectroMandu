@@ -1,76 +1,128 @@
-import React from "react";
+import { Mail, MapPin, Phone } from "lucide-react";
 
-const Contact = () => {
+export default function Contact() {
   return (
-    <div
-      className="min-h-screen bg-gradient-to-r from-cyan-500 via-blue-400 to-indigo-600 flex items-center justify-center px-4 py-10"
-    >
-      <div className="backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl shadow-2xl p-10 w-full max-w-5xl">
-        {/* Header */}
-        <h2 className="text-4xl font-bold text-white text-center mb-10">
-          Get in Touch with <span className="text-red-400">Electromandu</span>
-        </h2>
+    <section className="bg-gray-50 py-20 px-5">
+      <div className="max-w-6xl mx-auto">
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* Info Section */}
-          <div className="text-white space-y-6">
-            <div>
-              <h3 className="text-2xl font-semibold">Contact Info</h3>
-              <p className="text-gray-300">
-                Have questions about clothing, jewelry, or electronics? We're
-                here to help you find exactly what you need!
-              </p>
+        {/* Heading */}
+        <div className="text-center mb-14">
+          <h2 className="text-4xl font-bold text-gray-900">
+            Contact Us
+          </h2>
+          <p className="mt-3 text-gray-600 max-w-2xl mx-auto">
+            Have a question about an order or one of our products?
+            We'd love to hear from you.
+          </p>
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12">
+
+          {/* Contact Info */}
+          <div className="space-y-6">
+
+            <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border">
+              <div className="bg-blue-100 p-3 rounded-xl">
+                <MapPin className="text-blue-600" />
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-lg">
+                  Address
+                </h3>
+                <p className="text-gray-600">
+                  Imadol, Lalitpur, Nepal
+                </p>
+              </div>
             </div>
-            <div className="space-y-2">
-              <p>
-                <strong>📍 Address:</strong> Imadol, Lalitpur, Nepal
-              </p>
-              <p>
-                <strong>📧 Email:</strong> support@electromandu.com
-              </p>
-              <p>
-                <strong>📞 Phone:</strong> +977 98123 45678
-              </p>
+
+            <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border">
+              <div className="bg-red-100 p-3 rounded-xl">
+                <Mail className="text-red-500" />
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-lg">
+                  Email
+                </h3>
+                <p className="text-gray-600">
+                  support@electromandu.com
+                </p>
+              </div>
             </div>
+
+            <div className="flex items-start gap-4 p-6 bg-white rounded-2xl shadow-sm border">
+              <div className="bg-green-100 p-3 rounded-xl">
+                <Phone className="text-green-600" />
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-lg">
+                  Phone
+                </h3>
+                <p className="text-gray-600">
+                  +977 98123 45678
+                </p>
+              </div>
+            </div>
+
           </div>
 
-          {/* Form Section */}
-          <form className="space-y-6">
-            <div>
-              <label className="block text-white mb-1">Your Name</label>
-              <input
-                type="text"
-                placeholder="krishanta shrestha"
-                className="w-full px-4 py-2 bg-white/20 border border-white/30 text-white rounded-xl placeholder-gray-200 focus:outline-none focus:ring-2 focus:ring-red-500"
-              />
-            </div>
-            <div>
-              <label className="block text-white mb-1">Email Address</label>
-              <input
-                type="email"
-                placeholder="krishanta63@gamil.com"
-                className="w-full px-4 py-2 bg-white/20 border border-white/30 text-white rounded-xl placeholder-gray-200 focus:outline-none focus:ring-2 focus:ring-red-500"
-              />
-            </div>
-            <div>
-              <label className="block text-white mb-1">Your Message</label>
-              <textarea
-                rows="4"
-                placeholder="Type your message..."
-                className="w-full px-4 py-2 bg-white/20 border border-white/30 text-white rounded-xl placeholder-gray-200 focus:outline-none focus:ring-2 focus:ring-red-500"
-              ></textarea>
-            </div>
-            <button
-              type="submit"
-              className="w-full bg-gradient-to-r from-red-500 to-purple-500 text-white font-semibold py-2 rounded-xl hover:opacity-90 transition-all duration-300"
-            >
-              Send Message 🚀
-            </button>
-          </form>
+          {/* Form */}
+          <div className="bg-white rounded-2xl shadow-sm border p-8">
+
+            <h3 className="text-2xl font-semibold mb-6">
+              Send Message
+            </h3>
+
+            <form className="space-y-5">
+
+              <div>
+                <label className="text-sm font-medium text-gray-700">
+                  Name
+                </label>
+
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  className="mt-2 w-full rounded-xl border px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <div>
+                <label className="text-sm font-medium text-gray-700">
+                  Email
+                </label>
+
+                <input
+                  type="email"
+                  placeholder="you@example.com"
+                  className="mt-2 w-full rounded-xl border px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <div>
+                <label className="text-sm font-medium text-gray-700">
+                  Message
+                </label>
+
+                <textarea
+                  rows={5}
+                  placeholder="Write your message..."
+                  className="mt-2 w-full rounded-xl border px-4 py-3 outline-none resize-none focus:ring-2 focus:ring-blue-500"
+                />
+              </div>
+
+              <button className="w-full rounded-xl bg-blue-600 py-3 text-white font-semibold hover:bg-blue-700 transition">
+                Send Message
+              </button>
+
+            </form>
+
+          </div>
+
         </div>
       </div>
-    </div>
+    </section>
   );
-};
-
-export default Contact;
+}

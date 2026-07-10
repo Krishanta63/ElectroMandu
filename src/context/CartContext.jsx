@@ -1,5 +1,6 @@
 import { createContext, useContext, useState } from "react";
 import { toast } from "react-toastify";
+// eslint-disable-next-line react-refresh/only-export-components
 export const CartContext = createContext(null);
 
 export const CartProvider = ({ children }) => {
